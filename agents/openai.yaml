@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Collaboration Context"
+  short_description: "Stable collaboration preferences and context maintenance."
+  default_prompt: "Use $ai-collaboration-context to keep replies concise, maintain stable collaboration preferences, and update context when I explicitly ask."
